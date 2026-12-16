@@ -8,38 +8,42 @@
   <title>Teaching | Abida Sultana</title>
   <link rel="stylesheet" href="style.css">
 
-  <!-- Teaching Page Formatting -->
   <style>
 
+    /* Overall Page Spacing */
+    .teaching-page {
+      padding: 45px 0;
+    }
+
     .teaching-group {
-      margin-top: 35px;
+      margin-top: 25px;
     }
 
     /* Section Headings */
     .teaching-group h2 {
-      font-size: 26px;
+      font-size: 23px;
       font-weight: 600;
-      padding: 12px 16px;
+      padding: 8px 12px;
       border-left: 4px solid;
       border-radius: 3px;
-      margin-bottom: 12px;
+      margin-bottom: 8px;
     }
 
-    /* University of Florida: Teal */
+    /* University of Florida */
     .uf h2 {
       color: #245e60;
       background-color: #eaf2ef;
       border-color: #245e60;
     }
 
-    /* Oklahoma State University: Blue */
+    /* Oklahoma State University */
     .osu h2 {
       color: #345782;
       background-color: #eaf0f8;
       border-color: #345782;
     }
 
-    /* Guest Lecture: Burgundy */
+    /* Guest Lecture */
     .guest h2 {
       color: #873e50;
       background-color: #f8edef;
@@ -48,30 +52,62 @@
 
     /* Teaching Position */
     .teaching-role {
-      font-size: 15px;
+      font-size: 14px;
       color: var(--muted);
       font-weight: 600;
-      margin-top: 15px;
-      margin-bottom: 5px;
+      margin: 8px 0;
     }
 
-    /* Course Titles */
-    .teaching-group .project h3 {
-      font-size: 19px;
+    /* Compact Course Rows */
+    .course-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: start;
+      gap: 15px;
+      padding: 9px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .course-row:last-child {
+      border-bottom: none;
+    }
+
+    .course-title {
+      font-size: 16px;
       font-weight: 500;
       line-height: 1.5;
-      margin-bottom: 7px;
     }
 
-    /* Year and Semester Information */
-    .teaching-group .project p {
+    .course-year {
+      font-size: 13px;
+      color: var(--muted);
+      white-space: nowrap;
+      text-align: right;
+    }
+
+    .lecture-detail {
       font-size: 14px;
-      line-height: 1.7;
+      color: var(--muted);
+      margin-top: 3px;
     }
 
-    /* Spacing Between Courses */
-    .teaching-group .project {
-      padding: 16px 0;
+    /* Mobile Formatting */
+    @media (max-width: 600px) {
+
+      .course-row {
+        grid-template-columns: 1fr;
+        gap: 3px;
+      }
+
+      .course-year {
+        text-align: left;
+        white-space: normal;
+      }
+
+      .teaching-group h2 {
+        font-size: 21px;
+      }
+
     }
 
   </style>
@@ -82,7 +118,7 @@
 
   <a class="skip" href="#main">Skip to content</a>
 
-  <!-- Navigation Menu -->
+  <!-- Navigation -->
   <header>
     <div class="wrap nav">
 
@@ -102,16 +138,14 @@
 
   <main id="main" class="wrap">
 
-    <section class="page">
+    <section class="page teaching-page">
 
       <h1>Teaching</h1>
 
       <p>
-        My teaching experience includes serving as a teaching assistant
-        in political science and interdisciplinary undergraduate courses
-        at the University of Florida and Oklahoma State University.
-        I have worked with courses covering American government,
-        political institutions, constitutional law, and social science.
+        My teaching experience includes political science and
+        interdisciplinary undergraduate courses at the University
+        of Florida and Oklahoma State University.
       </p>
 
       <!-- University of Florida -->
@@ -121,29 +155,30 @@
 
         <p class="teaching-role">Teaching Assistant</p>
 
-        <article class="project">
+        <div class="course-row">
+          <span class="course-title">
+            IDS 2935: For the Culture
+          </span>
+          <span class="course-year">
+            2024–2026 (3 semesters)
+          </span>
+        </div>
 
-          <h3>IDS 2935: For the Culture</h3>
+        <div class="course-row">
+          <span class="course-title">
+            POS 2041: American Government
+          </span>
+          <span class="course-year">
+            2024–2025 (3 semesters)
+          </span>
+        </div>
 
-          <p>2024–2026 &middot; 3 semesters</p>
-
-        </article>
-
-        <article class="project">
-
-          <h3>POS 2041: American Government</h3>
-
-          <p>2024–2025 &middot; 3 semesters</p>
-
-        </article>
-
-        <article class="project">
-
-          <h3>IDS 2935: Sports as Social Science</h3>
-
-          <p>2025</p>
-
-        </article>
+        <div class="course-row">
+          <span class="course-title">
+            IDS 2935: Sports as Social Science
+          </span>
+          <span class="course-year">2025</span>
+        </div>
 
       </section>
 
@@ -154,29 +189,30 @@
 
         <p class="teaching-role">Teaching Assistant</p>
 
-        <article class="project">
+        <div class="course-row">
+          <span class="course-title">
+            POLS 1113: Introduction to American Government
+          </span>
+          <span class="course-year">
+            2022–2023 (2 semesters)
+          </span>
+        </div>
 
-          <h3>POLS 1113: Introduction to American Government</h3>
+        <div class="course-row">
+          <span class="course-title">
+            POLS 2890: The Imperial Presidency
+          </span>
+          <span class="course-year">
+            2021–2022 (2 semesters)
+          </span>
+        </div>
 
-          <p>2022–2023 &middot; 2 semesters</p>
-
-        </article>
-
-        <article class="project">
-
-          <h3>POLS 2890: The Imperial Presidency</h3>
-
-          <p>2021–2022 &middot; 2 semesters</p>
-
-        </article>
-
-        <article class="project">
-
-          <h3>POLS 4963: American Constitutional Law</h3>
-
-          <p>2021</p>
-
-        </article>
+        <div class="course-row">
+          <span class="course-title">
+            POLS 4963: American Constitutional Law
+          </span>
+          <span class="course-year">2021</span>
+        </div>
 
       </section>
 
@@ -185,19 +221,25 @@
 
         <h2>Guest Lecture</h2>
 
-        <article class="project">
+        <div class="course-row">
 
-          <h3>POS 3204: Political Behavior</h3>
+          <div>
+            <span class="course-title">
+              POS 3204: Political Behavior
+            </span>
 
-          <p>
-            University of Florida &middot; Fall 2025
-          </p>
+            <div class="lecture-detail">
+              University of Florida
+            </div>
 
-          <p>
-            Lecture: <em>Is It Irrational to Vote?</em>
-          </p>
+            <div class="lecture-detail">
+              <em>Is It Irrational to Vote?</em>
+            </div>
+          </div>
 
-        </article>
+          <span class="course-year">Fall 2025</span>
+
+        </div>
 
       </section>
 
@@ -205,7 +247,6 @@
 
   </main>
 
-  <!-- Footer -->
   <footer>
     <div class="wrap">&copy; Abida Sultana</div>
   </footer>
