@@ -1,17 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Academic website of Abida Sultana, Ph.D. candidate in Political Science at the University of Florida.">
+  <meta name="description" content="Teaching experience of Abida Sultana, Ph.D. candidate in Political Science at the University of Florida.">
   <title>Teaching | Abida Sultana</title>
   <link rel="stylesheet" href="style.css">
+
+  <!-- Teaching Page Formatting -->
+  <style>
+
+    .teaching-group {
+      margin-top: 35px;
+    }
+
+    /* Section Headings */
+    .teaching-group h2 {
+      font-size: 26px;
+      font-weight: 600;
+      padding: 12px 16px;
+      border-left: 4px solid;
+      border-radius: 3px;
+      margin-bottom: 12px;
+    }
+
+    /* University of Florida: Teal */
+    .uf h2 {
+      color: #245e60;
+      background-color: #eaf2ef;
+      border-color: #245e60;
+    }
+
+    /* Oklahoma State University: Blue */
+    .osu h2 {
+      color: #345782;
+      background-color: #eaf0f8;
+      border-color: #345782;
+    }
+
+    /* Guest Lecture: Burgundy */
+    .guest h2 {
+      color: #873e50;
+      background-color: #f8edef;
+      border-color: #873e50;
+    }
+
+    /* Teaching Position */
+    .teaching-role {
+      font-size: 15px;
+      color: var(--muted);
+      font-weight: 600;
+      margin-top: 15px;
+      margin-bottom: 5px;
+    }
+
+    /* Course Titles */
+    .teaching-group .project h3 {
+      font-size: 19px;
+      font-weight: 500;
+      line-height: 1.5;
+      margin-bottom: 7px;
+    }
+
+    /* Year and Semester Information */
+    .teaching-group .project p {
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    /* Spacing Between Courses */
+    .teaching-group .project {
+      padding: 16px 0;
+    }
+
+  </style>
+
 </head>
+
 <body>
+
   <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Navigation Menu -->
   <header>
     <div class="wrap nav">
+
       <a class="brand" href="index.html">Abida Sultana</a>
+
       <nav aria-label="Main navigation">
         <a href="index.html">Home</a>
         <a href="research.html">Research</a>
@@ -20,51 +96,119 @@
         <a href="cv.html">CV</a>
         <a href="contact.html">Contact</a>
       </nav>
+
     </div>
   </header>
+
   <main id="main" class="wrap">
+
     <section class="page">
+
       <h1>Teaching</h1>
-      <p>My teaching experience includes serving as a teaching assistant in political science and interdisciplinary undergraduate courses at the University of Florida and Oklahoma State University. I have worked with courses covering American government, political institutions, constitutional law, and social science.</p>
-      <section style="margin-top: 40px;">
+
+      <p>
+        My teaching experience includes serving as a teaching assistant
+        in political science and interdisciplinary undergraduate courses
+        at the University of Florida and Oklahoma State University.
+        I have worked with courses covering American government,
+        political institutions, constitutional law, and social science.
+      </p>
+
+      <!-- University of Florida -->
+      <section class="teaching-group uf">
+
         <h2>University of Florida</h2>
-        <p style="color: var(--muted); font-weight: 600;">Teaching Assistant</p>
+
+        <p class="teaching-role">Teaching Assistant</p>
+
         <article class="project">
+
           <h3>IDS 2935: For the Culture</h3>
+
           <p>2024–2026 &middot; 3 semesters</p>
+
         </article>
+
         <article class="project">
+
           <h3>POS 2041: American Government</h3>
+
           <p>2024–2025 &middot; 3 semesters</p>
+
         </article>
+
         <article class="project">
+
           <h3>IDS 2935: Sports as Social Science</h3>
+
           <p>2025</p>
+
         </article>
-        <h2 style="margin-top: 36px;">Guest Lecture</h2>
-        <article class="project">
-          <h3>POS 3204: Political Behavior</h3>
-          <p>Fall 2025 &middot; Lecture: <em>Is It Irrational to Vote?</em></p>
-        </article>
+
       </section>
-      <section style="margin-top: 48px;">
+
+      <!-- Oklahoma State University -->
+      <section class="teaching-group osu">
+
         <h2>Oklahoma State University</h2>
-        <p style="color: var(--muted); font-weight: 600;">Teaching Assistant</p>
+
+        <p class="teaching-role">Teaching Assistant</p>
+
         <article class="project">
+
           <h3>POLS 1113: Introduction to American Government</h3>
+
           <p>2022–2023 &middot; 2 semesters</p>
+
         </article>
+
         <article class="project">
+
           <h3>POLS 2890: The Imperial Presidency</h3>
+
           <p>2021–2022 &middot; 2 semesters</p>
+
         </article>
+
         <article class="project">
+
           <h3>POLS 4963: American Constitutional Law</h3>
+
           <p>2021</p>
+
         </article>
+
       </section>
+
+      <!-- Guest Lecture -->
+      <section class="teaching-group guest">
+
+        <h2>Guest Lecture</h2>
+
+        <article class="project">
+
+          <h3>POS 3204: Political Behavior</h3>
+
+          <p>
+            University of Florida &middot; Fall 2025
+          </p>
+
+          <p>
+            Lecture: <em>Is It Irrational to Vote?</em>
+          </p>
+
+        </article>
+
+      </section>
+
     </section>
+
   </main>
-  <footer><div class="wrap">&copy; Abida Sultana</div></footer>
+
+  <!-- Footer -->
+  <footer>
+    <div class="wrap">&copy; Abida Sultana</div>
+  </footer>
+
 </body>
 </html>
