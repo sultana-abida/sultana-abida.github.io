@@ -7,6 +7,50 @@
   <meta name="description" content="Academic website of Abida Sultana, Ph.D. candidate in Political Science at the University of Florida.">
   <title>Abida Sultana | Political Science</title>
   <link rel="stylesheet" href="style.css">
+
+  <!-- Homepage Formatting -->
+  <style>
+
+    /* Name */
+    .hero h1 {
+      font-size: clamp(32px, 4vw, 44px);
+      font-weight: 500;
+      margin-bottom: 14px;
+    }
+
+    /* Recent Publications Heading */
+    .recent-publications h2 {
+      font-size: 26px;
+      font-weight: 600;
+      color: #245e60;
+      background-color: #eaf2ef;
+      border-left: 4px solid #245e60;
+      border-radius: 3px;
+      padding: 12px 16px;
+      margin-bottom: 12px;
+    }
+
+    /* Paper Titles */
+    .recent-publications .project h3 {
+      font-size: 19px;
+      font-weight: 500;
+      line-height: 1.5;
+      margin-bottom: 7px;
+    }
+
+    /* Author and Journal Information */
+    .recent-publications .project p {
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    /* Spacing Between Publications */
+    .recent-publications .project {
+      padding: 16px 0;
+    }
+
+  </style>
+
 </head>
 
 <body>
@@ -82,32 +126,38 @@
       </div>
 
       <!-- Profile Picture and Academic Links -->
-<!-- Profile Picture and Academic Links -->
-<aside>
+      <aside>
 
-  <div class="portrait">
-    <img src="profile.png" alt="Abida Sultana">
-  </div>
+        <div class="portrait">
+          <img src="profile.png" alt="Abida Sultana">
+        </div>
 
-  <div style="margin-top: 15px; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 14px; font-size: 14px;">
+        <div style="margin-top: 15px;
+                    display: flex;
+                    flex-wrap: wrap;
+                    justify-content: center;
+                    gap: 8px 14px;
+                    font-size: 14px;">
 
-    <a href="mailto:sultana.a@ufl.edu">Email</a>
+          <a href="mailto:sultana.a@ufl.edu">Email</a>
 
-    <a href="https://scholar.google.com/citations?user=cxiVq-gAAAAJ"
-       target="_blank" rel="noopener">
-      Google Scholar
-    </a>
+          <a href="https://scholar.google.com/citations?user=cxiVq-gAAAAJ"
+             target="_blank" rel="noopener">
+            Google Scholar
+          </a>
 
-    <a href="cv.html">CV</a>
+          <a href="cv.html">CV</a>
 
-  </div>
+        </div>
 
-</aside>
+      </aside>
 
     </div>
 
-    <!-- Peer-Reviewed Publications -->
-    <section class="page" style="border-top: 1px solid var(--line); padding-top: 36px;">
+    <!-- Recent Publications -->
+    <section class="page recent-publications"
+             style="border-top: 1px solid var(--line);
+                    padding-top: 36px;">
 
       <h2>Recent Publications</h2>
 
