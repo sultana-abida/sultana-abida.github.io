@@ -1,17 +1,76 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Academic website of Abida Sultana, Ph.D. student in Political Science at the University of Florida.">
+  <meta name="description" content="Contact information for Abida Sultana, Ph.D. candidate in Political Science at the University of Florida.">
   <title>Contact | Abida Sultana</title>
   <link rel="stylesheet" href="style.css">
+
+  <!-- Contact Page Formatting -->
+  <style>
+
+    .contact-group {
+      margin-top: 35px;
+    }
+
+    /* Section Headings */
+    .contact-group h2 {
+      font-size: 26px;
+      font-weight: 600;
+      padding: 12px 16px;
+      border-left: 4px solid;
+      border-radius: 3px;
+      margin-bottom: 20px;
+    }
+
+    /* University Contact: Teal */
+    .university-contact h2 {
+      color: #245e60;
+      background-color: #eaf2ef;
+      border-color: #245e60;
+    }
+
+    /* Professional Profiles: Blue */
+    .professional-profiles h2 {
+      color: #345782;
+      background-color: #eaf0f8;
+      border-color: #345782;
+    }
+
+    /* Contact Information */
+    .contact-details {
+      padding: 0 16px;
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    /* Profile Information */
+    .profile-item {
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--line);
+      font-size: 15px;
+    }
+
+    .profile-item:last-child {
+      border-bottom: none;
+    }
+
+  </style>
+
 </head>
+
 <body>
+
   <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Navigation Menu -->
   <header>
     <div class="wrap nav">
+
       <a class="brand" href="index.html">Abida Sultana</a>
+
       <nav aria-label="Main navigation">
         <a href="index.html">Home</a>
         <a href="research.html">Research</a>
@@ -20,76 +79,98 @@
         <a href="cv.html">CV</a>
         <a href="contact.html" aria-current="page">Contact</a>
       </nav>
+
     </div>
   </header>
-<main id="main" class="wrap">
 
-  <section class="page">
+  <main id="main" class="wrap">
 
-    <h1>Contact</h1>
+    <section class="page">
 
-    <!-- University Contact Information -->
-    <div class="contact">
+      <h1>Contact</h1>
 
-      <p>
-        <strong>Department of Political Science</strong><br>
-        University of Florida<br>
-        234 Anderson Hall<br>
-        P.O. Box 117325<br>
-        Gainesville, FL 32611-7325
-      </p>
+      <!-- University Contact Information -->
+      <section class="contact-group university-contact">
 
-      <p>
-        <strong>Email:</strong>
-        <a href="mailto:sultana.a@ufl.edu">
-          sultana.a@ufl.edu
-        </a>
-      </p>
+        <h2>University Contact Information</h2>
 
-      <p>
-        <strong>University Profile:</strong>
-        <a href="https://polisci.ufl.edu/directory/abida-sultana/"
-           target="_blank" rel="noopener">
-          UF Department of Political Science
-        </a>
-      </p>
+        <div class="contact-details">
 
-    </div>
+          <p>
+            <strong>Department of Political Science</strong><br>
+            University of Florida<br>
+            234 Anderson Hall<br>
+            P.O. Box 117325<br>
+            Gainesville, FL 32611-7325
+          </p>
 
-    <!-- Professional Profiles -->
-    <section style="margin-top: 40px;">
+          <p>
+            <strong>Email:</strong>
+            <a href="mailto:sultana.a@ufl.edu">
+              sultana.a@ufl.edu
+            </a>
+          </p>
 
-      <h2>Professional Profiles</h2>
+          <p>
+            <strong>University Profile:</strong>
+            <a href="https://polisci.ufl.edu/directory/abida-sultana/"
+               target="_blank" rel="noopener">
+              UF Department of Political Science
+            </a>
+          </p>
 
-      <p>
-        <strong>Google Scholar:</strong>
-        <a href="https://scholar.google.com/citations?user=cxiVq-gAAAAJ"
-           target="_blank" rel="noopener">
-          View Publications
-        </a>
-      </p>
+        </div>
 
-      <p>
-        <strong>LinkedIn:</strong>
-        <a href="https://www.linkedin.com/in/abida-sultana-5690a9135/"
-           target="_blank" rel="noopener">
-          Abida Sultana
-        </a>
-      </p>
+      </section>
 
-      <p>
-        <strong>ORCID:</strong>
-        <a href="https://orcid.org/0009-0004-9773-0110"
-           target="_blank" rel="noopener">
-          0009-0004-9773-0110
-        </a>
-      </p>
+      <!-- Professional Profiles -->
+      <section class="contact-group professional-profiles">
+
+        <h2>Professional Profiles</h2>
+
+        <div class="profile-item">
+
+          <strong>Google Scholar:</strong>
+
+          <a href="https://scholar.google.com/citations?user=cxiVq-gAAAAJ"
+             target="_blank" rel="noopener">
+            View Publications
+          </a>
+
+        </div>
+
+        <div class="profile-item">
+
+          <strong>LinkedIn:</strong>
+
+          <a href="https://www.linkedin.com/in/abida-sultana-5690a9135/"
+             target="_blank" rel="noopener">
+            Abida Sultana
+          </a>
+
+        </div>
+
+        <div class="profile-item">
+
+          <strong>ORCID:</strong>
+
+          <a href="https://orcid.org/0009-0004-9773-0110"
+             target="_blank" rel="noopener">
+            0009-0004-9773-0110
+          </a>
+
+        </div>
+
+      </section>
 
     </section>
 
-  </section>
+  </main>
 
-</main>
-  <footer><div class="wrap">&copy; Abida Sultana</div></footer>
+  <!-- Footer -->
+  <footer>
+    <div class="wrap">&copy; Abida Sultana</div>
+  </footer>
+
 </body>
 </html>
