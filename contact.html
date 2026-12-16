@@ -8,53 +8,87 @@
   <title>Contact | Abida Sultana</title>
   <link rel="stylesheet" href="style.css">
 
-  <!-- Contact Page Formatting -->
   <style>
 
-    .contact-group {
-      margin-top: 35px;
+    /* Contact Page Layout */
+    .contact-page {
+      padding: 50px 0;
     }
 
-    /* Section Headings */
-    .contact-group h2 {
-      font-size: 26px;
-      font-weight: 600;
-      padding: 12px 16px;
-      border-left: 4px solid;
-      border-radius: 3px;
-      margin-bottom: 20px;
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      margin-top: 25px;
+      padding-top: 25px;
+      border-top: 1px solid var(--line);
     }
 
-    /* University Contact: Teal */
-    .university-contact h2 {
-      color: #245e60;
-      background-color: #eaf2ef;
-      border-color: #245e60;
+    /* Subsection Headings */
+    .contact-grid h2 {
+      font-size: 23px;
+      font-weight: 500;
+      color: var(--accent);
+      margin-bottom: 18px;
     }
 
-    /* Professional Profiles: Blue */
-    .professional-profiles h2 {
-      color: #345782;
-      background-color: #eaf0f8;
-      border-color: #345782;
-    }
-
-    /* Contact Information */
-    .contact-details {
-      padding: 0 16px;
+    /* Contact Details */
+    .contact-info {
       font-size: 15px;
-      line-height: 1.8;
+      line-height: 1.9;
     }
 
-    /* Profile Information */
-    .profile-item {
-      padding: 12px 16px;
-      border-bottom: 1px solid var(--line);
-      font-size: 15px;
+    .contact-info p {
+      margin-bottom: 15px;
     }
 
-    .profile-item:last-child {
-      border-bottom: none;
+    /* Professional Profiles */
+    .professional-profiles {
+      border-left: 1px solid var(--line);
+      padding-left: 40px;
+    }
+
+    .profile-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .profile-list li {
+      margin-bottom: 14px;
+      font-size: 16px;
+    }
+
+    .profile-list a {
+      text-decoration: none;
+      color: var(--accent);
+    }
+
+    .profile-list a:hover {
+      text-decoration: underline;
+    }
+
+    .profile-detail {
+      display: block;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    /* Mobile Layout */
+    @media (max-width: 700px) {
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+      }
+
+      .professional-profiles {
+        border-left: none;
+        padding-left: 0;
+        padding-top: 25px;
+        border-top: 1px solid var(--line);
+      }
+
     }
 
   </style>
@@ -65,7 +99,7 @@
 
   <a class="skip" href="#main">Skip to content</a>
 
-  <!-- Navigation Menu -->
+  <!-- Navigation -->
   <header>
     <div class="wrap nav">
 
@@ -85,89 +119,87 @@
 
   <main id="main" class="wrap">
 
-    <section class="page">
+    <section class="page contact-page">
 
       <h1>Contact</h1>
 
-      <!-- University Contact Information -->
-      <section class="contact-group university-contact">
+      <div class="contact-grid">
 
-        <h2>University Contact Information</h2>
+        <!-- Left Column: Contact Information -->
+        <section class="contact-info">
 
-        <div class="contact-details">
+          <h2>Contact Information</h2>
 
           <p>
-            <strong>Department of Political Science</strong><br>
-            University of Florida<br>
+            <strong>Abida Sultana</strong><br>
+            Department of Political Science<br>
+            University of Florida
+          </p>
+
+          <p>
             234 Anderson Hall<br>
             P.O. Box 117325<br>
             Gainesville, FL 32611-7325
           </p>
 
           <p>
-            <strong>Email:</strong>
+            <strong>Email:</strong><br>
             <a href="mailto:sultana.a@ufl.edu">
               sultana.a@ufl.edu
             </a>
           </p>
 
-          <p>
-            <strong>University Profile:</strong>
-            <a href="https://polisci.ufl.edu/directory/abida-sultana/"
-               target="_blank" rel="noopener">
-              UF Department of Political Science
-            </a>
-          </p>
+        </section>
 
-        </div>
+        <!-- Right Column: Professional Profiles -->
+        <section class="professional-profiles">
 
-      </section>
+          <h2>Professional Profiles</h2>
 
-      <!-- Professional Profiles -->
-      <section class="contact-group professional-profiles">
+          <ul class="profile-list">
 
-        <h2>Professional Profiles</h2>
+            <li>
+              <a href="https://polisci.ufl.edu/directory/abida-sultana/"
+                 target="_blank" rel="noopener">
+                University Profile
+              </a>
+            </li>
 
-        <div class="profile-item">
+            <li>
+              <a href="https://scholar.google.com/citations?user=cxiVq-gAAAAJ"
+                 target="_blank" rel="noopener">
+                Google Scholar
+              </a>
+            </li>
 
-          <strong>Google Scholar:</strong>
+            <li>
+              <a href="https://www.linkedin.com/in/abida-sultana-5690a9135/"
+                 target="_blank" rel="noopener">
+                LinkedIn
+              </a>
+            </li>
 
-          <a href="https://scholar.google.com/citations?user=cxiVq-gAAAAJ"
-             target="_blank" rel="noopener">
-            View Publications
-          </a>
+            <li>
+              <a href="https://orcid.org/0009-0004-9773-0110"
+                 target="_blank" rel="noopener">
+                ORCID
+              </a>
 
-        </div>
+              <span class="profile-detail">
+                0009-0004-9773-0110
+              </span>
+            </li>
 
-        <div class="profile-item">
+          </ul>
 
-          <strong>LinkedIn:</strong>
+        </section>
 
-          <a href="https://www.linkedin.com/in/abida-sultana-5690a9135/"
-             target="_blank" rel="noopener">
-            Abida Sultana
-          </a>
-
-        </div>
-
-        <div class="profile-item">
-
-          <strong>ORCID:</strong>
-
-          <a href="https://orcid.org/0009-0004-9773-0110"
-             target="_blank" rel="noopener">
-            0009-0004-9773-0110
-          </a>
-
-        </div>
-
-      </section>
+      </div>
 
     </section>
 
   </main>
 
-  <!-- Footer -->
   <footer>
     <div class="wrap">&copy; Abida Sultana</div>
   </footer>
