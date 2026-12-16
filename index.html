@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Academic website of Abida Sultana, Ph.D. student in Political Science at the University of Florida.">
+  <title>Abida Sultana | Political Science</title>
+  <style>
+    /* EDIT YOUR COLORS HERE */
+    :root {
+      --background: #fbfaf7;
+      --paper: #ffffff;
+      --ink: #202b31;
+      --muted: #59666b;
+      --accent: #245e60;
+      --accent-light: #eaf2ef;
+      --line: #dce2df;
+      --width: 1050px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 85px; }
+    body { margin: 0; background: var(--background); color: var(--ink); font: 16px/1.75 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    a { color: var(--accent); text-underline-offset: 4px; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+    .wrap { max-width: var(--width); margin: 0 auto; padding: 0 30px; }
+    .skip { position: absolute; left: 12px; top: -100px; background: white; padding: 10px; z-index: 3; }
+    .skip:focus { top: 8px; }
+    header { position: sticky; top: 0; z-index: 2; background: var(--background); border-bottom: 1px solid var(--line); }
+    .nav { display: flex; justify-content: space-between; align-items: center; gap: 20px; min-height: 72px; flex-wrap: wrap; }
+    .brand { font-family: Georgia, serif; font-size: 22px; font-weight: bold; color: var(--ink); text-decoration: none; }
+    nav { display: flex; flex-wrap: wrap; gap: 22px; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600; }
+    nav a:hover { color: var(--accent); text-decoration: underline; }
+    .hero { display: grid; grid-template-columns: minmax(0,1fr) 230px; align-items: center; gap: 65px; padding: 90px 0 70px; }
+    .eyebrow { text-transform: uppercase; letter-spacing: .16em; font-size: 11px; font-weight: 700; color: var(--accent); margin: 0 0 12px; }
+    h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; line-height: 1.2; font-weight: normal; }
+    h1 { font-size: clamp(44px, 7vw, 70px); letter-spacing: -.045em; margin: 0 0 14px; }
+    .role { font-size: 19px; color: var(--muted); margin: 0 0 26px; line-height: 1.5; }
+    .intro { max-width: 660px; margin: 0 0 26px; }
+    .portrait { width: 100%; aspect-ratio: 4/5; display: grid; place-items: center; border-radius: 4px; background: var(--accent-light); border: 1px solid var(--line); color: var(--accent); font: 54px Georgia, serif; overflow: hidden; }
+    .portrait img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .button { display: inline-block; padding: 9px 18px; border: 1px solid var(--accent); border-radius: 4px; color: var(--accent); text-decoration: none; font-size: 14px; font-weight: 600; }
+    .button.primary { color: white; background: var(--accent); }
+    .button:hover { text-decoration: underline; }
+    section { padding: 50px 0; border-top: 1px solid var(--line); }
+    h2 { font-size: 36px; letter-spacing: -.025em; margin: 0 0 22px; }
+    h3 { font-size: 24px; margin: 0 0 9px; }
+    p { margin: 0 0 16px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+    .tag { background: var(--accent-light); padding: 5px 12px; border-radius: 3px; font-size: 13px; color: var(--accent); }
+    .project { padding: 23px 0; border-bottom: 1px solid var(--line); }
+    .project:first-of-type { padding-top: 8px; }
+    .project:last-child { border-bottom: 0; padding-bottom: 0; }
+    .project p { color: var(--muted); max-width: 770px; margin-bottom: 0; }
+    .note { color: var(--muted); font-size: 14px; }
+    .contact { background: var(--accent-light); padding: 32px; border-radius: 5px; }
+    .contact p:last-child { margin-bottom: 0; }
+    footer { border-top: 1px solid var(--line); padding: 24px 0; font-size: 13px; color: var(--muted); }
+    @media (max-width: 720px) {
+      html { scroll-padding-top: 150px; }
+      .wrap { padding: 0 22px; }
+      .nav { padding: 15px 0; gap: 8px; }
+      nav { width: 100%; gap: 16px; }
+      .hero { grid-template-columns: 1fr; gap: 25px; padding: 48px 0; }
+      .portrait { grid-row: 1; width: 135px; aspect-ratio: 1; font-size: 36px; }
+      section { padding: 36px 0; }
+      .contact { padding: 24px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home">Abida Sultana</a>
+      <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#research">Research</a>
+        <a href="#teaching">Teaching</a>
+        <a href="#cv">CV</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <!-- HOME: Edit your name, affiliation, and introduction. -->
+    <div class="hero" id="home">
+      <div>
+        <p class="eyebrow">Academic website</p>
+        <h1>Abida Sultana</h1>
+        <p class="role">Ph.D. Student in Political Science<br>University of Florida</p>
+        <p class="intro">Welcome! I study American politics, with interests in political behavior, elections, partisanship, and public opinion. My research examines when and why voters depart from party-consistent political choices.</p>
+        <div class="actions">
+          <a class="button primary" href="#research">Explore my research</a>
+          <a class="button" href="#cv">Curriculum vitae</a>
+        </div>
+      </div>
+      <!-- PHOTO: Upload profile.jpg to your repository. Then replace the next div with:
+           <div class="portrait"><img src="profile.jpg" alt="Abida Sultana"></div> -->
+      <div class="portrait" aria-hidden="true">AS</div>
+    </div>
+    <!-- RESEARCH: These are suggested descriptions; revise them before publishing. -->
+    <section id="research">
+      <p class="eyebrow">Research agenda</p>
+      <h2>Research</h2>
+      <p>My research focuses on understanding voter behavior and the conditions under which partisan loyalty gives way to electoral defection.</p>
+      <div class="tags" aria-label="Research interests">
+        <span class="tag">American Politics</span><span class="tag">Political Behavior</span><span class="tag">Elections</span><span class="tag">Public Opinion</span><span class="tag">Political Methodology</span>
+      </div>
+      <div class="project" style="margin-top: 30px;">
+        <h3>Issue Cross-Pressures and Electoral Defection</h3>
+        <p>Examining how disagreement between voters' policy preferences and their party affiliations relates to vote choice and turnout.</p>
+      </div>
+      <div class="project">
+        <h3>Campaign Contact and Partisan Loyalty</h3>
+        <p>Investigating the relationship between campaign outreach and voters' decisions to remain loyal to their party or defect.</p>
+      </div>
+      <div class="project">
+        <h3>Candidate Experience and Split-Ticket Voting</h3>
+        <p>Exploring whether differences in candidates' prior political experience help explain split-ticket voting in statewide elections.</p>
+      </div>
+      <!-- Add publications, working papers, and links here when ready. -->
+    </section>
+    <section id="teaching">
+      <p class="eyebrow">Instruction and mentoring</p>
+      <h2>Teaching</h2>
+      <p>Teaching information will be added here.</p>
+      <!-- Example: <h3>Course name</h3><p>Teaching Assistant, Fall 2026</p> -->
+    </section>
+    <section id="cv">
+      <p class="eyebrow">Academic background</p>
+      <h2>Curriculum Vitae</h2>
+      <p>My CV will be available here.</p>
+      <!-- Upload cv.pdf, then remove the placeholder paragraph above and uncomment the link below.
+      <a class="button primary" href="cv.pdf">View CV (PDF)</a>
+      -->
+    </section>
+    <section id="contact">
+      <div class="contact">
+        <p class="eyebrow">Get in touch</p>
+        <h2>Contact</h2>
+        <p>Department of Political Science<br>University of Florida<br>Gainesville, Florida</p>
+        <!-- Replace the sample email and uncomment the next line when ready.
+        <p><a href="mailto:your-email@example.com">your-email@example.com</a></p>
+        -->
+        <!-- Add Google Scholar, ORCID, or other public profile links here. -->
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">&copy; Abida Sultana</div></footer>
+</body>
+</html>
