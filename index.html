@@ -8,7 +8,6 @@
   <title>Abida Sultana | Political Science</title>
   <link rel="stylesheet" href="style.css">
 
-  <!-- Homepage Formatting -->
   <style>
 
     /* Name */
@@ -16,6 +15,23 @@
       font-size: clamp(32px, 4vw, 44px);
       font-weight: 500;
       margin-bottom: 14px;
+    }
+
+    /* Profile Picture */
+    .hero .portrait {
+      width: 100%;
+      aspect-ratio: auto;
+      display: block;
+      overflow: hidden;
+      border-radius: 4px;
+    }
+
+    .hero .portrait img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: contain;
+      transform: none;
     }
 
     /* Recent Publications Heading */
@@ -47,6 +63,14 @@
     /* Spacing Between Publications */
     .recent-publications .project {
       padding: 16px 0;
+    }
+
+    /* Portrait Size on Mobile */
+    @media (max-width: 720px) {
+      .hero .portrait {
+        max-width: 250px;
+        margin: 0 auto;
+      }
     }
 
   </style>
@@ -129,7 +153,7 @@
       <aside>
 
         <div class="portrait">
-          <img src="profile.jpg" alt="Abida Sultana">
+          <img src="profile.webp" alt="Abida Sultana">
         </div>
 
         <div style="margin-top: 15px;
